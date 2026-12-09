@@ -19,7 +19,7 @@ runs:
   using: composite
   steps:
     - name: Install JSON Schema CLI
-      uses: sourcemeta/jsonschema@v14.0.4
+      uses: sourcemeta/jsonschema@438a11b56a58db9804f0dc5d70f7f67d2d1781ce # v14.0.4
 
     - name: Validate configuration
       shell: bash
